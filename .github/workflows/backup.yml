@@ -1,0 +1,48 @@
+name: Weekly content backup
+
+on:
+  schedule:
+    # Sunday 09:00 UTC (early morning in Montreal)
+    - cron: '0 9 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: content-backup
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup SSH
+        env:
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          echo "$DEPLOY_KEY" > ~/.ssh/id_rsa
+          chmod 600 ~/.ssh/id_rsa
+          ssh-keyscan -H srv.aediroum.ca >> ~/.ssh/known_hosts 2>/dev/null
+
+      - name: Export public content
+        run: |
+          mkdir -p backup
+          ssh calculum@srv.aediroum.ca "cd /srv/calculum && source calculum-venv/venv/bin/activate && python manage.py export_content" > "$RUNNER_TEMP/content.json"
+          python3 -m json.tool "$RUNNER_TEMP/content.json" > /dev/null
+          mv "$RUNNER_TEMP/content.json" backup/content.json
+
+      - name: Commit if changed
+        run: |
+          git add backup/content.json
+          if git diff --cached --quiet; then
+            echo "Content unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Weekly content backup"
+          git pull --rebase origin main
+          git push origin HEAD:main

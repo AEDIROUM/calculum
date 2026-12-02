@@ -32,6 +32,20 @@ Tout le contenu est géré via **Django Admin** :
 python manage.py makemigrations
 ```
 
+## Sauvegarde du contenu
+
+Chaque dimanche, une GitHub Action enregistre le contenu public du site dans
+`backup/content.json` (rencontres, problèmes, aide-mémoire, évènements visibles).
+Les comptes et les évènements cachés n'y sont pas, ni les fichiers médias eux-mêmes.
+
+Pour restaurer dans une base de données vide :
+
+```bash
+python manage.py migrate
+python manage.py loaddata backup/content.json
+python manage.py createsuperuser
+```
+
 ## Run locally
 
 ```bash
