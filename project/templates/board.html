@@ -81,13 +81,7 @@
 	</div>
 	{% endfor %}
 
-	{% if page.paginator.num_pages > 1 %}
-	<nav class="pager">
-		{% if page.has_previous %}<a href="?session={{ selected_session.id }}&page={{ page.previous_page_number }}">&larr; Plus récent</a>{% endif %}
-		<span class="pager-current">Page {{ page.number }} / {{ page.paginator.num_pages }}</span>
-		{% if page.has_next %}<a href="?session={{ selected_session.id }}&page={{ page.next_page_number }}">Plus ancien &rarr;</a>{% endif %}
-	</nav>
-	{% endif %}
+	{% include "_pager.html" with session_id=selected_session.id %}
 {% else %}
 	<div class="no-meets">
 		<h3>Aucune rencontre pour cette session</h3>

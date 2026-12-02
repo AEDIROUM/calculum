@@ -188,25 +188,6 @@
 	margin-bottom: .75rem;
 }
 
-.pager {
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	gap: 1rem;
-	margin-top: 1rem;
-	padding-top: 1rem;
-	border-top: 1px solid var(--rule);
-	font-size: .9rem;
-}
-
-.pager a {
-	text-decoration: none;
-}
-
-.pager-current {
-	color: var(--ink-dim);
-}
-
 /* Mobile Responsive Styles */
 @media (max-width: 768px) {
 	.events-header {

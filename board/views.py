@@ -47,6 +47,7 @@ def meets(request: HttpRequest) -> HttpResponse:
     
     # Get meets for selected session
     page = None
+    page_range = []
     session_meets = []
     if selected_session:
         session_meets = meets.filter(session=selected_session)
@@ -67,6 +68,7 @@ def meets(request: HttpRequest) -> HttpResponse:
 
         paginator = Paginator(session_meets, MEETS_PER_PAGE)
         page = paginator.get_page(request.GET.get('page'))
+        page_range = paginator.get_elided_page_range(page.number, on_each_side=1, on_ends=1)
         session_meets = page.object_list
 
     return render(
@@ -77,6 +79,7 @@ def meets(request: HttpRequest) -> HttpResponse:
             'selected_session': selected_session,
             'meets': session_meets,
             'page': page,
+            'page_range': page_range,
             'has_meets': len(session_meets) > 0
         }
     )

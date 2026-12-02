@@ -71,12 +71,6 @@
 		</div>
 	{% endif %}
 
-	{% if page.paginator.num_pages > 1 %}
-	<nav class="pager">
-		{% if page.has_previous %}<a href="?page={{ page.previous_page_number }}">← Plus récent</a>{% endif %}
-		<span class="pager-current">Page {{ page.number }} / {{ page.paginator.num_pages }}</span>
-		{% if page.has_next %}<a href="?page={{ page.next_page_number }}">Plus ancien →</a>{% endif %}
-	</nav>
-	{% endif %}
+	{% include "_pager.html" %}
 </div>
 {% endblock %}

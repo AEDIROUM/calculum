@@ -21,7 +21,8 @@ def events(request: HttpRequest) -> HttpResponse:
     visible = Event.objects.prefetch_related('medias').filter(hidden=False).order_by('-start')
     paginator = Paginator(visible, EVENTS_PER_PAGE)
     page = paginator.get_page(request.GET.get('page'))
-    return render(request, 'events.html', context={'events': page, 'page': page})
+    page_range = paginator.get_elided_page_range(page.number, on_each_side=1, on_ends=1)
+    return render(request, 'events.html', context={'events': page, 'page': page, 'page_range': page_range})
 
 
 @csrf_exempt

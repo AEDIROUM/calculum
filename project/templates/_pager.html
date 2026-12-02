@@ -1,0 +1,25 @@
+{% if page.paginator.num_pages > 1 %}
+<nav class="pager" aria-label="Pagination">
+	{% if page.has_previous %}
+	<a class="pager-item" href="?{% if session_id %}session={{ session_id }}&amp;{% endif %}page={{ page.previous_page_number }}" rel="prev" aria-label="Page précédente">&lsaquo;</a>
+	{% else %}
+	<span class="pager-item disabled" aria-hidden="true">&lsaquo;</span>
+	{% endif %}
+
+	{% for number in page_range %}
+		{% if number == page.number %}
+		<span class="pager-item current" aria-current="page">{{ number }}</span>
+		{% elif number == page.paginator.ELLIPSIS %}
+		<span class="pager-item gap">{{ number }}</span>
+		{% else %}
+		<a class="pager-item" href="?{% if session_id %}session={{ session_id }}&amp;{% endif %}page={{ number }}" aria-label="Page {{ number }}">{{ number }}</a>
+		{% endif %}
+	{% endfor %}
+
+	{% if page.has_next %}
+	<a class="pager-item" href="?{% if session_id %}session={{ session_id }}&amp;{% endif %}page={{ page.next_page_number }}" rel="next" aria-label="Page suivante">&rsaquo;</a>
+	{% else %}
+	<span class="pager-item disabled" aria-hidden="true">&rsaquo;</span>
+	{% endif %}
+</nav>
+{% endif %}
