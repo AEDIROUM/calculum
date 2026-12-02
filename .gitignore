@@ -223,3 +223,6 @@ restart.log
 get-pip.py
 project/staticfiles/
 html/
+
+# Database dumps hold accounts, never commit them
+calculum_data.json
