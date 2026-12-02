@@ -1,6 +1,11 @@
 from django.db import models
 from django.contrib.auth.models import User
 from datetime import datetime
+import re
+
+# Kattis pages that list problems: a contest or a problem source
+KATTIS_LIST_URL = re.compile(r'kattis\.com/(?:contests|problem-sources)/[^/?#]+')
+KATTIS_PROBLEM_HREF = re.compile(r'/problems/([^/?#]+)')
 
 
 class Session(models.Model):
@@ -98,24 +103,20 @@ class Meet(models.Model):
             )
         super().save(*args, **kwargs)
 
-        # Auto-fetch problems from Kattis contest if contest_link exists
-        if self.contest_link and 'kattis.com/contests/' in self.contest_link:
+        # Auto-fetch problems if contest_link is a Kattis contest or problem source
+        if self.contest_link and KATTIS_LIST_URL.search(self.contest_link):
             try:
                 self._fetch_kattis_problems()
             except Exception as e:
                 print(f"Warning: Failed to fetch Kattis problems for meet {self.id}: {str(e)}")
 
     def _fetch_kattis_problems(self):
-        """Fetch problems from Kattis contest and create Problem objects"""
+        """Fetch problems from a Kattis listing page and create Problem objects"""
         import requests
         from bs4 import BeautifulSoup
-        import re
+        from urllib.parse import urljoin
 
-        if not self.contest_link:
-            return
-
-        contest_match = re.search(r'/contests/([^/?]+)', self.contest_link)
-        if not contest_match:
+        if not self.contest_link or not KATTIS_LIST_URL.search(self.contest_link):
             return
 
         try:
@@ -131,22 +132,18 @@ class Meet(models.Model):
             print(f"Error parsing HTML: {str(e)}")
             return
 
-        problem_links = soup.find_all('a', href=re.compile(r'/(?:contests/[^/]+/)?problems/[^/?]+'))
+        # Rows can link to the same problem several times (name, language,
+        # statistics), so keep only the slug and build one canonical URL.
+        slugs = {}
+        for link in soup.find_all('a', href=True):
+            match = KATTIS_PROBLEM_HREF.search(link['href'])
+            if match:
+                slugs[match.group(1)] = None
 
-        for link in problem_links:
+        for slug in slugs:
             try:
-                problem_url = link.get('href')
-                if not problem_url:
-                    continue
-
-                problem_url = re.sub(r'/contests/[^/]+/problems/', '/problems/', problem_url)
-
-                if not problem_url.startswith('http'):
-                    base_url = 'https://open.kattis.com' if 'open.kattis.com' in self.contest_link else 'https://kattis.com'
-                    problem_url = base_url + problem_url
-
                 problem, _ = Problem.objects.get_or_create(
-                    link=problem_url,
+                    link=urljoin(self.contest_link, f'/problems/{slug}'),
                     defaults={'platform': 'Kattis'}
                 )
                 problem.meets.add(self)
