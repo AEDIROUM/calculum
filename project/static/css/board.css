@@ -13,6 +13,18 @@
 	padding-bottom: 0;
 }
 
+.board-title {
+	display: flex;
+	align-items: baseline;
+	flex-wrap: wrap;
+	column-gap: .75rem;
+}
+
+.session-info {
+	color: var(--ink-dim);
+	font-size: .86rem;
+}
+
 .session-selector {
 	display: flex;
 	align-items: center;

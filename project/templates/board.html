@@ -10,7 +10,12 @@
 
 {% block content %}
 <div class="board-header">
-	<h2>Rencontres</h2>
+	<div class="board-title">
+		<h2>Rencontres</h2>
+		{% if selected_session %}
+		<span class="session-info">{{ selected_session.local }} &middot; {{ selected_session.get_day_display }} &middot; {{ selected_session.time|time:"H:i" }}</span>
+		{% endif %}
+	</div>
 
 	{% if sessions %}
 	<div class="session-selector">
@@ -25,13 +30,6 @@
 	</div>
 	{% endif %}
 </div>
-
-{% if selected_session %}
-<div class="card">
-	<div class="card-title">{{ selected_session.get_season_display }} {{ selected_session.year }}</div>
-	{{ selected_session.local }} &middot; {{ selected_session.get_day_display }} &middot; {{ selected_session.time|time:"H:i" }}
-</div>
-{% endif %}
 
 {% if has_meets %}
 	{% for meet in meets %}
