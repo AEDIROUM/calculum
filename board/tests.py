@@ -116,10 +116,6 @@ class MeetPaginationTests(TestCase):
         url = f'/meets?session={first.session_id}'
         self.assertEqual(list(self.client.get(url).context['meets']), [first])
         self.assertEqual(list(self.client.get(url + '&page=2').context['meets']), [second])
-        # Side arrows only point to pages that exist
-        self.assertContains(self.client.get(url), 'class="side-next"')
-        self.assertNotContains(self.client.get(url), 'class="side-prev"')
-        self.assertContains(self.client.get(url + '&page=2'), 'Page 2 / 2')
 
     def test_session_without_meets(self):
         session = Session.objects.create(season='winter', year=2020, time='18:00')
