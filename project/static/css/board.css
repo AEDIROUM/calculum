@@ -25,6 +25,54 @@
 	font-size: .86rem;
 }
 
+.board-controls {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 1rem;
+}
+
+.page-position,
+.side-pager { display: none; }
+
+/* With room beside the 980px column, paging moves into the side margins
+   and the bottom pager gives its height back to the meets */
+@media (min-width: 1100px) {
+	.bottom-pager { display: none; }
+
+	.page-position {
+		display: inline;
+		color: var(--ink-dim);
+		font-size: .86rem;
+		font-variant-numeric: tabular-nums;
+	}
+
+	.side-pager { display: block; }
+
+	.side-pager a {
+		position: fixed;
+		top: 50%;
+		transform: translateY(-50%);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		width: 2.75rem;
+		height: 7rem;
+		border: 1px solid var(--rule);
+		border-radius: 8px;
+		background: var(--paper-2);
+		color: var(--ink-dim);
+		font-size: 1.6rem;
+		text-decoration: none;
+	}
+
+	.side-pager a:hover { color: var(--ink); border-color: var(--rule-strong); }
+	.side-pager a:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+	.side-prev { left: calc(50% - 490px - 2.25rem); }
+	.side-next { right: calc(50% - 490px - 2.25rem); }
+}
+
 .session-selector {
 	display: flex;
 	align-items: center;

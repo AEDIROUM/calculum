@@ -17,6 +17,10 @@
 		{% endif %}
 	</div>
 
+	<div class="board-controls">
+	{% if page.paginator.num_pages > 1 %}
+	<span class="page-position">Page {{ page.number }} / {{ page.paginator.num_pages }}</span>
+	{% endif %}
 	{% if sessions %}
 	<div class="session-selector">
 		<label for="session-select">Session:</label>
@@ -29,6 +33,7 @@
 		</select>
 	</div>
 	{% endif %}
+	</div>
 </div>
 
 {% if has_meets %}
@@ -83,7 +88,10 @@
 	</div>
 	{% endfor %}
 
-	{% include "_pager.html" with session_id=selected_session.id %}
+	{% include "_side_pager.html" with session_id=selected_session.id %}
+	<div class="bottom-pager">
+		{% include "_pager.html" with session_id=selected_session.id %}
+	</div>
 {% else %}
 	<div class="no-meets">
 		<h3>Aucune rencontre pour cette session</h3>
