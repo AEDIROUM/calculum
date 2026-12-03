@@ -2,7 +2,7 @@ from django.contrib import admin
 from django.contrib.auth.models import User
 from django.contrib.auth.admin import UserAdmin as BaseUserAdmin
 from django.utils.html import format_html
-from board.models import Meet, Problem, Session
+from board.models import Meet, Problem, Session, parse_difficulty
 
 
 admin.site.site_header = "Edit website"
@@ -67,12 +67,11 @@ class ProblemAdmin(admin.ModelAdmin):
     ordering = ['-id']
 
     def difficulty_display(self, obj):
-        if not obj.difficulty:
-            return format_html('<span style="color:#999">—</span>')
-        level = obj.get_difficulty_level()
+        level, label = parse_difficulty(obj.difficulty, obj.difficulty_number)
+        if not level:
+            return format_html('<span style="color:#999">{}</span>', label)
         colors = {'easy': '#5cb85c', 'medium': '#f0ad4e', 'hard': '#d9534f'}
-        color = colors.get(level, '#333')
-        return format_html('<span style="color:{}">{}</span>', color, obj.difficulty)
+        return format_html('<span style="color:{}">{}</span>', colors[level], label)
     difficulty_display.short_description = 'Difficulty'
 
     def categories_list(self, obj):

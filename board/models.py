@@ -7,6 +7,38 @@ import re
 KATTIS_LIST_URL = re.compile(r'kattis\.com/(?:contests|problem-sources)/[^/?#]+')
 KATTIS_PROBLEM_HREF = re.compile(r'/problems/([^/?#]+)')
 
+# Where Kattis itself switches labels, used when only a score is known
+MEDIUM_FROM, HARD_FROM = 2.8, 5.5
+DIFFICULTY_WORD = re.compile(r'\b(easy|medium|hard)\b', re.IGNORECASE)
+DIFFICULTY_SCORE = re.compile(r'\d+(?:[.,]\d+)?')
+
+
+def parse_difficulty(text, number=None):
+    """Turn a stored difficulty into (level, label), whatever its shape.
+
+    Handles "7.7 Hard", "1.9 - 3.8 Medium", "Hard" and "7.7". The level is
+    'easy', 'medium', 'hard' or None, and the label reads "Hard · 7.7".
+    A level named by the source wins over one derived from the score.
+    """
+    text = (text or '').strip()
+    word = DIFFICULTY_WORD.search(text)
+    scores = [float(s.replace(',', '.')) for s in DIFFICULTY_SCORE.findall(text)]
+    if not text and number is not None:
+        scores = [number]
+
+    if word:
+        level = word.group(1).lower()
+    elif scores:
+        average = sum(scores) / len(scores)
+        level = 'easy' if average < MEDIUM_FROM else 'medium' if average < HARD_FROM else 'hard'
+    else:
+        return None, text or '-'
+
+    label = level.title()
+    if scores:
+        label += ' · ' + '–'.join(f'{score:.1f}' for score in scores)
+    return level, label
+
 
 class Session(models.Model):
     season = models.CharField(
@@ -305,24 +337,13 @@ class Problem(models.Model):
         return self.difficulty or "-"
 
     def get_difficulty_level(self):
-        """Return easy/medium/hard for styling"""
-        if not self.difficulty:
-            return None
-        d = self.difficulty.lower()
-        if 'easy' in d:
-            return 'easy'
-        elif 'medium' in d:
-            return 'medium'
-        elif 'hard' in d:
-            return 'hard'
-        if self.difficulty_number:
-            if self.difficulty_number < 3.0:
-                return 'easy'
-            elif self.difficulty_number < 5.0:
-                return 'medium'
-            else:
-                return 'hard'
-        return None
+        """Return easy/medium/hard for styling, or None if unknown"""
+        return parse_difficulty(self.difficulty, self.difficulty_number)[0]
+
+    def difficulty_badge(self):
+        """(level, label) for display, fetching the difficulty if not cached"""
+        self.get_difficulty()
+        return parse_difficulty(self.difficulty, self.difficulty_number)
 
     def __str__(self):
         import re

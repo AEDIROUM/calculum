@@ -8,7 +8,7 @@ from django.contrib.auth.models import User
 from django.core.management import CommandError, call_command
 from django.test import TestCase, override_settings
 
-from board.models import Meet, Problem, Session
+from board.models import Meet, Problem, Session, parse_difficulty
 from board.views import group_into_pages
 from cheatsheet.models import Algorithm, AlgorithmCategory
 from events.models import Event
@@ -121,3 +121,25 @@ class MeetPaginationTests(TestCase):
         session = Session.objects.create(season='winter', year=2020, time='18:00')
         response = self.client.get(f'/meets?session={session.pk}')
         self.assertContains(response, 'Aucune rencontre')
+
+
+class DifficultyTests(TestCase):
+    def test_every_stored_shape_reads_the_same_way(self):
+        for text, expected in [
+            ('7.7 Hard', ('hard', 'Hard · 7.7')),
+            ('2.6 - 6.8 Hard', ('hard', 'Hard · 2.6–6.8')),
+            ('1.9 – 3.8 Medium', ('medium', 'Medium · 1.9–3.8')),
+            ('Easy', ('easy', 'Easy')),
+            ('  medium ', ('medium', 'Medium')),
+            ('7.7', ('hard', 'Hard · 7.7')),
+            ('2,8', ('medium', 'Medium · 2.8')),
+            ('2.7', ('easy', 'Easy · 2.7')),
+            ('5.5', ('hard', 'Hard · 5.5')),
+        ]:
+            with self.subTest(text=text):
+                self.assertEqual(parse_difficulty(text), expected)
+
+    def test_unknown_values_get_no_level(self):
+        self.assertEqual(parse_difficulty(''), (None, '-'))
+        self.assertEqual(parse_difficulty('Unrated'), (None, 'Unrated'))
+        self.assertEqual(parse_difficulty('', 3.0), ('medium', 'Medium · 3.0'))

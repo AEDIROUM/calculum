@@ -67,7 +67,11 @@
 						<div class="problem-categories">{% for category in problem.categories.all %}{{ category.name }}{% if not forloop.last %}, {% endif %}{% endfor %}</div>
 						{% endif %}
 					</td>
-					<td data-label="Difficulté">{{ problem.get_difficulty }}</td>
+					<td data-label="Difficulté">
+						{% with badge=problem.difficulty_badge %}
+						{% if badge.0 %}<span class="difficulty difficulty-{{ badge.0 }}">{{ badge.1 }}</span>{% else %}{{ badge.1 }}{% endif %}
+						{% endwith %}
+					</td>
 					<td data-label="Liens">
 						{% if "http" in problem.link %}<a href="{{ problem.link }}" class="btn-sm" target="_blank" rel="noopener">Problème</a>{% endif %}
 						{% if problem.solution_link and "http" in problem.solution_link %}<a href="{{ problem.solution_link }}" class="btn-sm" target="_blank" rel="noopener">Solution</a>{% endif %}
