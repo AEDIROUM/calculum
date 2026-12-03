@@ -1,0 +1,5130 @@
+[
+ {
+  "model": "board.session",
+  "pk": 1,
+  "fields": {
+   "season": "autumn",
+   "year": 2022,
+   "local": "AA-3189",
+   "time": "18:00:00",
+   "day": "wednesday"
+  }
+ },
+ {
+  "model": "board.session",
+  "pk": 2,
+  "fields": {
+   "season": "autumn",
+   "year": 2023,
+   "local": "AA-3189",
+   "time": "18:00:00",
+   "day": "wednesday"
+  }
+ },
+ {
+  "model": "board.session",
+  "pk": 3,
+  "fields": {
+   "season": "summer",
+   "year": 2023,
+   "local": "AA-3189",
+   "time": "18:00:00",
+   "day": "wednesday"
+  }
+ },
+ {
+  "model": "board.session",
+  "pk": 4,
+  "fields": {
+   "season": "winter",
+   "year": 2023,
+   "local": "AA-3189",
+   "time": "18:00:00",
+   "day": "wednesday"
+  }
+ },
+ {
+  "model": "board.session",
+  "pk": 5,
+  "fields": {
+   "season": "autumn",
+   "year": 2024,
+   "local": "AA-3189",
+   "time": "18:00:00",
+   "day": "wednesday"
+  }
+ },
+ {
+  "model": "board.session",
+  "pk": 6,
+  "fields": {
+   "season": "winter",
+   "year": 2024,
+   "local": "AA-3189",
+   "time": "18:00:00",
+   "day": "wednesday"
+  }
+ },
+ {
+  "model": "board.session",
+  "pk": 7,
+  "fields": {
+   "season": "summer",
+   "year": 2025,
+   "local": "AA-3189",
+   "time": "18:00:00",
+   "day": "wednesday"
+  }
+ },
+ {
+  "model": "board.session",
+  "pk": 8,
+  "fields": {
+   "season": "winter",
+   "year": 2025,
+   "local": "AA-3189",
+   "time": "18:00:00",
+   "day": "wednesday"
+  }
+ },
+ {
+  "model": "board.session",
+  "pk": 9,
+  "fields": {
+   "season": "winter",
+   "year": 2026,
+   "local": "AA-3189",
+   "time": "18:30:00",
+   "day": "wednesday"
+  }
+ },
+ {
+  "model": "board.session",
+  "pk": 10,
+  "fields": {
+   "season": "autumn",
+   "year": 2026,
+   "local": "AA-3181",
+   "time": "16:30:00",
+   "day": "friday"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 1,
+  "fields": {
+   "date": "2026-01-21",
+   "session": 9,
+   "description": "",
+   "contest_link": "https://open.kattis.com/contests/rzj9tg"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 143,
+  "fields": {
+   "date": "2025-06-09",
+   "session": 7,
+   "description": "Pratique pour ICPC",
+   "contest_link": "https://open.kattis.com/contests/w8rsxs"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 144,
+  "fields": {
+   "date": "2025-06-02",
+   "session": 7,
+   "description": "Generation de mots !",
+   "contest_link": "https://open.kattis.com/contests/zi8h24"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 145,
+  "fields": {
+   "date": "2025-05-26",
+   "session": 7,
+   "description": "Tournoi du 26 Mai",
+   "contest_link": "https://open.kattis.com/contests/uszvgm"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 146,
+  "fields": {
+   "date": "2025-05-19",
+   "session": 7,
+   "description": "Tournoi du 19 Mai",
+   "contest_link": "https://open.kattis.com/contests/go6bes"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 147,
+  "fields": {
+   "date": "2025-03-11",
+   "session": 8,
+   "description": "Tournoi du 11 Mars",
+   "contest_link": "https://open.kattis.com/contests/e9nyny"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 148,
+  "fields": {
+   "date": "2025-01-21",
+   "session": 8,
+   "description": "Tournoi du 21 Janvier",
+   "contest_link": "https://open.kattis.com/contests/g32eo7"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 149,
+  "fields": {
+   "date": "2025-01-30",
+   "session": 8,
+   "description": "Sélection des CS Games",
+   "contest_link": "https://open.kattis.com/contests/dhse3h"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 150,
+  "fields": {
+   "date": "2024-11-27",
+   "session": 5,
+   "description": "Trees",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 151,
+  "fields": {
+   "date": "2024-11-20",
+   "session": 5,
+   "description": "Pratique problèmes ICPC Régionaux antérieurs)",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 152,
+  "fields": {
+   "date": "2024-10-09",
+   "session": 5,
+   "description": "Recherche binaire (Binary search)",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 153,
+  "fields": {
+   "date": "2024-10-02",
+   "session": 5,
+   "description": "Tri (Sorting)",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 154,
+  "fields": {
+   "date": "2024-09-25",
+   "session": 5,
+   "description": "Problemes de deux pointeurs",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 155,
+  "fields": {
+   "date": "2024-09-18",
+   "session": 5,
+   "description": "Continuation des problèmes de Piles (stacks) et introduction au Files (queues)",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 156,
+  "fields": {
+   "date": "2024-09-11",
+   "session": 5,
+   "description": "Continuation des problèmes d’array et introduction au Hachage (hashing) et Piles (stacks)",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 157,
+  "fields": {
+   "date": "2024-09-04",
+   "session": 5,
+   "description": "Introduction à la rencontre d’automne 2024.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 158,
+  "fields": {
+   "date": "2024-03-20",
+   "session": 6,
+   "description": "Les problèmes de cette semaine utilisent des piles, des files et des files de priorité.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 159,
+  "fields": {
+   "date": "2024-02-14",
+   "session": 6,
+   "description": "Nous nous intéressons cette semaine à des problèmes de stratégie ou de calcul liés à des jeux à deux ou plusieurs joueurs.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 160,
+  "fields": {
+   "date": "2024-02-07",
+   "session": 6,
+   "description": "Nous nous intéressons cette semaine à trois problèmes de recherche de sous-séquences croissantes optimales.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 161,
+  "fields": {
+   "date": "2024-01-24",
+   "session": 6,
+   "description": "Afin de sélectionner les membres de la délégation du DIRO pour les CS Games qui auront lieu au mois de mars prochain, nous avons organisé un concours interne.",
+   "contest_link": "https://open.kattis.com/contests/qi7iz2"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 162,
+  "fields": {
+   "date": "2023-11-27",
+   "session": 2,
+   "description": "Nous nous intéressons cette semaine à des problèmes impliquant divers calculs.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 163,
+  "fields": {
+   "date": "2023-11-13",
+   "session": 2,
+   "description": "Nous nous intéressons cette semaine à des problèmes qui consistent à calculer des chemins à travers des graphes respectant certaines propriétés.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 164,
+  "fields": {
+   "date": "2023-10-09",
+   "session": 2,
+   "description": "Nous étudions cette semaine des problèmes en lien avec de la combinatoire et/ou des graphes.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 165,
+  "fields": {
+   "date": "2023-10-02",
+   "session": 2,
+   "description": "Un aperçu des différentes stratégies applicables aux problèmes de programmation compétitive: recherche exhaustive, programmation dynamique, diviser pour régner, vorace.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 166,
+  "fields": {
+   "date": "2023-06-21",
+   "session": 3,
+   "description": "Aujourd’hui a eu lieu la dernière rencontre du club pour la saison 2022–2023.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 167,
+  "fields": {
+   "date": "2023-06-14",
+   "session": 3,
+   "description": "Les problèmes de cette semaine sont tirés du concours régional NWERC 2022.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 168,
+  "fields": {
+   "date": "2023-05-31",
+   "session": 3,
+   "description": "Nous étudions cette semaine une série de problèmes qui demande de déchiffrer ou de décrypter un ensemble de chiffrements.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 169,
+  "fields": {
+   "date": "2023-05-17",
+   "session": 3,
+   "description": "Nous débutons cette semaine les rencontres d’été du club, avec des problèmes choisis en référence au club RADAR nouvellement formé pendant l’hiver.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 170,
+  "fields": {
+   "date": "2023-04-05",
+   "session": 4,
+   "description": "Nous étudierons cette semaine une série de problèmes de géométrie.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 171,
+  "fields": {
+   "date": "2023-03-29",
+   "session": 4,
+   "description": "Nous étudierons cette semaine une série de problèmes pouvant être résolus avec diviser pour régner.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 172,
+  "fields": {
+   "date": "2023-03-15",
+   "session": 4,
+   "description": "En l’honneur de la journée de π, nous consacrerons cette séance à l’écriture de programmes pour approcher sa valeur à l’aide de méthodes diverses.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 173,
+  "fields": {
+   "date": "2023-03-08",
+   "session": 4,
+   "description": "Nous étudierons cette semaine une série de problèmes pouvant être résolus en employant une approche vorace.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 174,
+  "fields": {
+   "date": "2023-02-15",
+   "session": 4,
+   "description": "Nous avons étudié cette semaine une série de problèmes sur les graphes.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 175,
+  "fields": {
+   "date": "2023-02-08",
+   "session": 4,
+   "description": "Nous avons terminé l’étude des problèmes de recherche exhaustive et discuterons de leur solution. Les solutions apparaîtront sur cette page prochainement.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 176,
+  "fields": {
+   "date": "2023-02-01",
+   "session": 4,
+   "description": "Nous avons étudions une série de problèmes qui font appel à diverses techniques de recherche exhaustive.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 177,
+  "fields": {
+   "date": "2023-01-25",
+   "session": 4,
+   "description": "Nous avons discuté des solutions aux problèmes de la semaine passée. Les solutions apparaîtront sur cette page prochainement.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 178,
+  "fields": {
+   "date": "2023-01-18",
+   "session": 4,
+   "description": "Pour commencer la session d’hiver, nous étudierons une belle série de problèmes qui mêlent algorithmique et mathématiques.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 179,
+  "fields": {
+   "date": "2022-12-08",
+   "session": 1,
+   "description": "Pour clore la session d’automne, nous avons présenté les solutions des problèmes de l’ICPC 2021 étudiés la semaine précédente.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 180,
+  "fields": {
+   "date": "2022-12-01",
+   "session": 1,
+   "description": "Nous avons commencé à étudier une série de problèmes issus de l’édition de l’année passée de l’ICPC en Amérique du Nord.",
+   "contest_link": "https://nena21.kattis.com/contests/nena21/problems"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 181,
+  "fields": {
+   "date": "2022-11-24",
+   "session": 1,
+   "description": "L’objectif de cette rencontre était de se mettre dans des conditions similaires à celles d’un concours de programmation. Pendant deux heures, vous avez dû résoudre le plus de problèmes possible parmi 5 problèmes dévoilés le jour même.",
+   "contest_link": "https://open.kattis.com/contests/n25qzb"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 182,
+  "fields": {
+   "date": "2022-11-17",
+   "session": 1,
+   "description": "Nous passerons en revue ensemble les problèmes de programmation dynamique et leurs solutions, et nous discuterons du concours d’entraînement à venir la semaine prochaine.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 183,
+  "fields": {
+   "date": "2022-11-10",
+   "session": 1,
+   "description": "Nous avons travaillé sur les problèmes de programmation dynamique annoncés la semaine précédente.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 184,
+  "fields": {
+   "date": "2022-11-03",
+   "session": 1,
+   "description": "Nous avons repris nos rencontres hebdomadaires en commençant par discuter des solutions aux problèmes de graphes. Nous avons ensuite débuté une nouvelle série de problèmes sur la programmation dynamique.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 185,
+  "fields": {
+   "date": "2022-10-20",
+   "session": 1,
+   "description": "Nous avons travaillé sur les problèmes de graphes annoncés la semaine précédente.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 186,
+  "fields": {
+   "date": "2022-10-13",
+   "session": 1,
+   "description": "Nous avons discuté des solutions aux problèmes sur les chaînes de caractères, puis une nouvelle série de problèmes sur les graphes a été annoncée.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 187,
+  "fields": {
+   "date": "2022-10-06",
+   "session": 1,
+   "description": "Nous avons poursuivi l’étude de la série de problèmes de la semaine précédente sur les chaînes de caractères, avec quelques problèmes supplémentaires pour celles et ceux qui en voulaient davantage!",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 188,
+  "fields": {
+   "date": "2022-09-29",
+   "session": 1,
+   "description": "Nous avons discuté de nos solutions pour la série de problèmes géométriques. Nous avons ensuite travaillé sur une nouvelle série de problèmes liés aux chaînes de caractères.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 189,
+  "fields": {
+   "date": "2022-09-22",
+   "session": 1,
+   "description": "Cette première rencontre a été l’occasion de poursuivre la discussion sur les activités du club. La première série de problèmes y a également présentée.",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 190,
+  "fields": {
+   "date": "2026-01-28",
+   "session": 9,
+   "description": "",
+   "contest_link": "https://open.kattis.com/contests/auhsff"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 191,
+  "fields": {
+   "date": "2026-02-05",
+   "session": 9,
+   "description": "",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 192,
+  "fields": {
+   "date": "2026-02-11",
+   "session": 9,
+   "description": "",
+   "contest_link": "https://calculum.aediroum.ca/events/domjudge1"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 193,
+  "fields": {
+   "date": "2026-03-18",
+   "session": 9,
+   "description": "",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 194,
+  "fields": {
+   "date": "2026-10-09",
+   "session": 10,
+   "description": "",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 195,
+  "fields": {
+   "date": "2026-10-16",
+   "session": 10,
+   "description": "",
+   "contest_link": ""
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 196,
+  "fields": {
+   "date": "2026-10-23",
+   "session": 10,
+   "description": "",
+   "contest_link": "https://open.kattis.com/problem-sources/German%20Collegiate%20Programming%20Contest%20(GCPC)%202011"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 198,
+  "fields": {
+   "date": "2026-10-30",
+   "session": 10,
+   "description": "",
+   "contest_link": "https://open.kattis.com/problem-sources/German%20Collegiate%20Programming%20Contest%20(GCPC)%202011"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 199,
+  "fields": {
+   "date": "2026-11-06",
+   "session": 10,
+   "description": "",
+   "contest_link": "https://open.kattis.com/problem-sources/2026%20ICPC%20Mid-Central%20and%20Rocky%20Mountain%20Regional%20Contest"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 200,
+  "fields": {
+   "date": "2026-11-20",
+   "session": 10,
+   "description": "",
+   "contest_link": "https://open.kattis.com/problem-sources/Benelux%20Algorithm%20Programming%20Contest%20(BAPC)%202020"
+  }
+ },
+ {
+  "model": "board.meet",
+  "pk": 201,
+  "fields": {
+   "date": "2026-11-27",
+   "session": 10,
+   "description": "",
+   "contest_link": "https://open.kattis.com/problem-sources/Benelux%20Algorithm%20Programming%20Contest%20(BAPC)%202020"
+  }
+ },
+ {
+  "model": "cheatsheet.algorithmcategory",
+  "pk": 85,
+  "fields": {
+   "name": "Algorithms",
+   "description": ""
+  }
+ },
+ {
+  "model": "cheatsheet.algorithmcategory",
+  "pk": 86,
+  "fields": {
+   "name": "Data Structures",
+   "description": ""
+  }
+ },
+ {
+  "model": "cheatsheet.algorithmcategory",
+  "pk": 87,
+  "fields": {
+   "name": "Dynamic Programming",
+   "description": ""
+  }
+ },
+ {
+  "model": "cheatsheet.algorithmcategory",
+  "pk": 88,
+  "fields": {
+   "name": "Game Theory",
+   "description": ""
+  }
+ },
+ {
+  "model": "cheatsheet.algorithmcategory",
+  "pk": 89,
+  "fields": {
+   "name": "Geometry",
+   "description": ""
+  }
+ },
+ {
+  "model": "cheatsheet.algorithmcategory",
+  "pk": 90,
+  "fields": {
+   "name": "Graph",
+   "description": ""
+  }
+ },
+ {
+  "model": "cheatsheet.algorithmcategory",
+  "pk": 91,
+  "fields": {
+   "name": "Greedy",
+   "description": ""
+  }
+ },
+ {
+  "model": "cheatsheet.algorithmcategory",
+  "pk": 92,
+  "fields": {
+   "name": "Mathematics",
+   "description": ""
+  }
+ },
+ {
+  "model": "cheatsheet.algorithmcategory",
+  "pk": 93,
+  "fields": {
+   "name": "Searching & Sorting",
+   "description": ""
+  }
+ },
+ {
+  "model": "cheatsheet.algorithmcategory",
+  "pk": 94,
+  "fields": {
+   "name": "Strings",
+   "description": ""
+  }
+ },
+ {
+  "model": "cheatsheet.algorithm",
+  "pk": 2,
+  "fields": {
+   "title": "Union-Find",
+   "category": 90,
+   "description": "",
+   "language": "python",
+   "code": "parent = [i for  i in range(n)]\r\nsize = [1 for _ in range(n)]\r\n\r\n\r\ndef find(a):\r\n    if parent[a]==a:\r\n        return a\r\n    parent[a] = find(parent[a])\r\n    return parent[a]\r\n    \r\ndef union(a, b):\r\n    a, b = find(a), find(b)\r\n    if size[b]>size[a]:\r\n        a, b = b, a\r\n    size[a] += size[b]\r\n    size[b] = 0\r\n    parent[b] = a",
+   "time_complexity": "O(α(n))",
+   "space_complexity": "O(n)",
+   "created_at": "2026-01-29 07:33:08.835562+00:00",
+   "updated_at": "2026-02-13 01:13:35.287862+00:00"
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 1,
+  "fields": {
+   "link": "https://kattis.com/problems/circlebounce",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    180
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 2,
+  "fields": {
+   "link": "https://kattis.com/problems/diagonals",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    180
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 3,
+  "fields": {
+   "link": "https://kattis.com/problems/dormroomdivide",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    180
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 4,
+  "fields": {
+   "link": "https://kattis.com/problems/doublepassword",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    180
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 5,
+  "fields": {
+   "link": "https://kattis.com/problems/failthemall",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    180
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 6,
+  "fields": {
+   "link": "https://kattis.com/problems/hopscotch500",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    180
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 7,
+  "fields": {
+   "link": "https://kattis.com/problems/problemsetconstruction",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    180
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 8,
+  "fields": {
+   "link": "https://kattis.com/problems/riseandfall",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    180
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 9,
+  "fields": {
+   "link": "https://kattis.com/problems/shortestmissingsubsequences",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    180
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 10,
+  "fields": {
+   "link": "https://kattis.com/problems/tetrisgeneration",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    180
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 11,
+  "fields": {
+   "link": "https://kattis.com/problems/treehopping",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    180
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 12,
+  "fields": {
+   "link": "https://kattis.com/problems/xorisland",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    180
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 13,
+  "fields": {
+   "link": "https://leetcode.com/problems/binary-search/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "Easy",
+   "difficulty_number": null,
+   "meets": [
+    152
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 14,
+  "fields": {
+   "link": "https://leetcode.com/problems/circular-array-loop/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    155
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 15,
+  "fields": {
+   "link": "https://leetcode.com/problems/combinations/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    157
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 16,
+  "fields": {
+   "link": "https://leetcode.com/problems/contains-duplicate/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    156
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 17,
+  "fields": {
+   "link": "https://leetcode.com/problems/design-a-stack-with-increment-operation/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    155
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 18,
+  "fields": {
+   "link": "https://leetcode.com/problems/design-front-middle-back-queue/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    156
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 19,
+  "fields": {
+   "link": "https://leetcode.com/problems/find-median-from-data-stream/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    156
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 20,
+  "fields": {
+   "link": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "Medium",
+   "difficulty_number": null,
+   "meets": [
+    152
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 21,
+  "fields": {
+   "link": "https://leetcode.com/problems/fizz-buzz/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    157
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 22,
+  "fields": {
+   "link": "https://leetcode.com/problems/flipping-an-image/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    157
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 23,
+  "fields": {
+   "link": "https://leetcode.com/problems/koko-eating-bananas/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "Medium",
+   "difficulty_number": null,
+   "meets": [
+    152
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 24,
+  "fields": {
+   "link": "https://leetcode.com/problems/merge-intervals/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    155
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 25,
+  "fields": {
+   "link": "https://leetcode.com/problems/missing-number/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    156
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 26,
+  "fields": {
+   "link": "https://leetcode.com/problems/rotate-image/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    157
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 27,
+  "fields": {
+   "link": "https://leetcode.com/problems/search-a-2d-matrix/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "Medium",
+   "difficulty_number": null,
+   "meets": [
+    152
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 28,
+  "fields": {
+   "link": "https://leetcode.com/problems/spiral-matrix-ii/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    157
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 29,
+  "fields": {
+   "link": "https://leetcode.com/problems/top-k-frequent-elements/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    156
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 30,
+  "fields": {
+   "link": "https://leetcode.com/problems/valid-parentheses/description/",
+   "platform": "LeetCode",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    155
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 119,
+  "fields": {
+   "link": "https://open.kattis.com/problems/aaah",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.4 Easy",
+   "difficulty_number": 1.4,
+   "meets": [
+    147
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 120,
+  "fields": {
+   "link": "https://open.kattis.com/problems/ada",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.4 Easy",
+   "difficulty_number": 2.4,
+   "meets": [
+    147
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 121,
+  "fields": {
+   "link": "https://open.kattis.com/problems/alienintegers",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "6.0 Hard",
+   "difficulty_number": 6.0,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 122,
+  "fields": {
+   "link": "https://open.kattis.com/problems/allpairspath",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.2 Medium",
+   "difficulty_number": 3.2,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 123,
+  "fields": {
+   "link": "https://open.kattis.com/problems/alphabet",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.9 Medium",
+   "difficulty_number": 2.9,
+   "meets": [
+    160
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 124,
+  "fields": {
+   "link": "https://open.kattis.com/problems/anagramcounting",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.8 Medium",
+   "difficulty_number": 3.8,
+   "meets": [
+    181
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 125,
+  "fields": {
+   "link": "https://open.kattis.com/problems/antipalindrome",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.0 Easy",
+   "difficulty_number": 2.0,
+   "meets": [
+    154
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 126,
+  "fields": {
+   "link": "https://open.kattis.com/problems/artwork",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "6.1 Hard",
+   "difficulty_number": 6.1,
+   "meets": [
+    146
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 127,
+  "fields": {
+   "link": "https://open.kattis.com/problems/autocoinomatic",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "6.7 Hard",
+   "difficulty_number": 6.7,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 128,
+  "fields": {
+   "link": "https://open.kattis.com/problems/autocorrect",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.6 Hard",
+   "difficulty_number": 5.6,
+   "meets": [
+    146
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 129,
+  "fields": {
+   "link": "https://open.kattis.com/problems/automatictrading",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.6 Medium",
+   "difficulty_number": 4.6,
+   "meets": [
+    186,
+    188
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 130,
+  "fields": {
+   "link": "https://open.kattis.com/problems/avion",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.4 Easy",
+   "difficulty_number": 1.4,
+   "meets": [
+    186,
+    188
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 131,
+  "fields": {
+   "link": "https://open.kattis.com/problems/avion/statistics#toplist_shortest_title",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    186
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 132,
+  "fields": {
+   "link": "https://open.kattis.com/problems/avoidingasteroids",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.0 Hard",
+   "difficulty_number": 7.0,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 133,
+  "fields": {
+   "link": "https://open.kattis.com/problems/babybites",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.6 Easy",
+   "difficulty_number": 1.6,
+   "meets": [
+    149
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 134,
+  "fields": {
+   "link": "https://open.kattis.com/problems/babynames",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.5 Medium",
+   "difficulty_number": 5.5,
+   "meets": [
+    156
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 135,
+  "fields": {
+   "link": "https://open.kattis.com/problems/bachetsgame",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.1 Medium",
+   "difficulty_number": 5.1,
+   "meets": [
+    178
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 136,
+  "fields": {
+   "link": "https://open.kattis.com/problems/ballotboxes",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.4 Medium",
+   "difficulty_number": 3.4,
+   "meets": [
+    173
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 137,
+  "fields": {
+   "link": "https://open.kattis.com/problems/batmanacci",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.3 Medium",
+   "difficulty_number": 3.3,
+   "meets": [
+    171
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 138,
+  "fields": {
+   "link": "https://open.kattis.com/problems/beepers",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.6 Medium",
+   "difficulty_number": 3.6,
+   "meets": [
+    163
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 139,
+  "fields": {
+   "link": "https://open.kattis.com/problems/bigintegers",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.8 Medium",
+   "difficulty_number": 4.8,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 140,
+  "fields": {
+   "link": "https://open.kattis.com/problems/billiard",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.3 Easy",
+   "difficulty_number": 2.3,
+   "meets": [
+    170
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 141,
+  "fields": {
+   "link": "https://open.kattis.com/problems/bing",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.4 Easy",
+   "difficulty_number": 2.4,
+   "meets": [
+    186,
+    188
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 142,
+  "fields": {
+   "link": "https://open.kattis.com/problems/birds",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.4 Easy",
+   "difficulty_number": 2.4,
+   "meets": [
+    173
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 143,
+  "fields": {
+   "link": "https://open.kattis.com/problems/bookclub",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.2 Medium",
+   "difficulty_number": 4.2,
+   "meets": [
+    174
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 144,
+  "fields": {
+   "link": "https://open.kattis.com/problems/booking",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.9 Medium",
+   "difficulty_number": 4.9,
+   "meets": [
+    153
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 145,
+  "fields": {
+   "link": "https://open.kattis.com/problems/bottleflip",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.3 Easy",
+   "difficulty_number": 2.3,
+   "meets": [
+    167
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 146,
+  "fields": {
+   "link": "https://open.kattis.com/problems/breakingbad",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.2 Easy",
+   "difficulty_number": 2.2,
+   "meets": [
+    186
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 147,
+  "fields": {
+   "link": "https://open.kattis.com/problems/builddeps",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.4 Medium",
+   "difficulty_number": 3.4,
+   "meets": [
+    163
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 148,
+  "fields": {
+   "link": "https://open.kattis.com/problems/cantinaofbabel",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.8 Medium",
+   "difficulty_number": 2.8,
+   "meets": [
+    186
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 149,
+  "fields": {
+   "link": "https://open.kattis.com/problems/carddivisibility",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.8 Medium",
+   "difficulty_number": 3.8,
+   "meets": [
+    146
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 150,
+  "fields": {
+   "link": "https://open.kattis.com/problems/cardhand",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.5 Medium",
+   "difficulty_number": 4.5,
+   "meets": [
+    146,
+    176
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 151,
+  "fields": {
+   "link": "https://open.kattis.com/problems/cartrouble",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.0 Medium",
+   "difficulty_number": 4.0,
+   "meets": [
+    181
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 152,
+  "fields": {
+   "link": "https://open.kattis.com/problems/catenyms",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "6.7 Hard",
+   "difficulty_number": 6.7,
+   "meets": [
+    163,
+    174
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 153,
+  "fields": {
+   "link": "https://open.kattis.com/problems/caveexploration",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.1 Medium",
+   "difficulty_number": 3.1,
+   "meets": [
+    147
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 154,
+  "fields": {
+   "link": "https://open.kattis.com/problems/champernownesubsequence",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.9 Medium",
+   "difficulty_number": 2.9,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 155,
+  "fields": {
+   "link": "https://open.kattis.com/problems/circuitmath",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.2 Easy",
+   "difficulty_number": 2.2,
+   "meets": [
+    158
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 156,
+  "fields": {
+   "link": "https://open.kattis.com/problems/circularcaramelcookie",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.1 Medium",
+   "difficulty_number": 4.1,
+   "meets": [
+    161,
+    167
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 157,
+  "fields": {
+   "link": "https://open.kattis.com/problems/closestpair2",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.7 Hard",
+   "difficulty_number": 5.7,
+   "meets": [
+    171
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 158,
+  "fields": {
+   "link": "https://open.kattis.com/problems/closestsums",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.4 Easy",
+   "difficulty_number": 2.4,
+   "meets": [
+    176
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 159,
+  "fields": {
+   "link": "https://open.kattis.com/problems/codeguessing",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.6 Easy",
+   "difficulty_number": 2.6,
+   "meets": [
+    151
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 160,
+  "fields": {
+   "link": "https://open.kattis.com/problems/coinstacks",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.8 Medium",
+   "difficulty_number": 4.8,
+   "meets": [
+    149
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 161,
+  "fields": {
+   "link": "https://open.kattis.com/problems/collidingtraffic",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.7 Medium",
+   "difficulty_number": 3.7,
+   "meets": [
+    148
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 162,
+  "fields": {
+   "link": "https://open.kattis.com/problems/commercials",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.8 Easy",
+   "difficulty_number": 1.8,
+   "meets": [
+    182,
+    184
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 163,
+  "fields": {
+   "link": "https://open.kattis.com/problems/commonfactors",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.1 Medium",
+   "difficulty_number": 4.1,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 164,
+  "fields": {
+   "link": "https://open.kattis.com/problems/communicationssatellite",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.0 Medium",
+   "difficulty_number": 3.0,
+   "meets": [
+    169
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 165,
+  "fields": {
+   "link": "https://open.kattis.com/problems/compass",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.1 Easy",
+   "difficulty_number": 2.1,
+   "meets": [
+    146
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 166,
+  "fields": {
+   "link": "https://open.kattis.com/problems/conformity",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.5 Easy",
+   "difficulty_number": 1.5,
+   "meets": [
+    156
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 167,
+  "fields": {
+   "link": "https://open.kattis.com/problems/connectingcomputers",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.1 Hard",
+   "difficulty_number": 7.1,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 168,
+  "fields": {
+   "link": "https://open.kattis.com/problems/connectn",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.4 Medium",
+   "difficulty_number": 3.4,
+   "meets": [
+    159
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 169,
+  "fields": {
+   "link": "https://open.kattis.com/problems/countingstars",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.6 Easy",
+   "difficulty_number": 2.6,
+   "meets": [
+    169
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 170,
+  "fields": {
+   "link": "https://open.kattis.com/problems/crackingrsa",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.1 Easy",
+   "difficulty_number": 2.1,
+   "meets": [
+    178
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 171,
+  "fields": {
+   "link": "https://open.kattis.com/problems/crackingthecode",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "6.1 Hard",
+   "difficulty_number": 6.1,
+   "meets": [
+    168
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 172,
+  "fields": {
+   "link": "https://open.kattis.com/problems/dasblinkenlights",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.6 Easy",
+   "difficulty_number": 1.6,
+   "meets": [
+    178
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 173,
+  "fields": {
+   "link": "https://open.kattis.com/problems/deduplicatingfiles",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.6 Medium",
+   "difficulty_number": 3.6,
+   "meets": [
+    156
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 174,
+  "fields": {
+   "link": "https://open.kattis.com/problems/delimitersoup",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.8 Easy",
+   "difficulty_number": 1.8,
+   "meets": [
+    155
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 175,
+  "fields": {
+   "link": "https://open.kattis.com/problems/diagonalcut",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.7 Medium",
+   "difficulty_number": 3.7,
+   "meets": [
+    162
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 176,
+  "fields": {
+   "link": "https://open.kattis.com/problems/dimensionalanalysis",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "8.1 Hard",
+   "difficulty_number": 8.1,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 177,
+  "fields": {
+   "link": "https://open.kattis.com/problems/dogs",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.4 Medium",
+   "difficulty_number": 5.4,
+   "meets": [
+    146
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 178,
+  "fields": {
+   "link": "https://open.kattis.com/problems/dragonballs",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.8 Hard",
+   "difficulty_number": 5.8,
+   "meets": [
+    170
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 179,
+  "fields": {
+   "link": "https://open.kattis.com/problems/drunkvigenere",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.6 Easy",
+   "difficulty_number": 1.6,
+   "meets": [
+    168
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 180,
+  "fields": {
+   "link": "https://open.kattis.com/problems/dyslectionary",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.7 Easy",
+   "difficulty_number": 2.7,
+   "meets": [
+    153
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 181,
+  "fields": {
+   "link": "https://open.kattis.com/problems/electricaloutlets",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.4 Easy",
+   "difficulty_number": 1.4,
+   "meets": [
+    148
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 182,
+  "fields": {
+   "link": "https://open.kattis.com/problems/elevatortrouble",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.9 Easy",
+   "difficulty_number": 1.9,
+   "meets": [
+    186
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 183,
+  "fields": {
+   "link": "https://open.kattis.com/problems/entertainmentbox",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.9 Hard",
+   "difficulty_number": 5.9,
+   "meets": [
+    158
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 184,
+  "fields": {
+   "link": "https://open.kattis.com/problems/erraticants",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.2 Medium",
+   "difficulty_number": 5.2,
+   "meets": [
+    164
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 185,
+  "fields": {
+   "link": "https://open.kattis.com/problems/espresso",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.9 Easy",
+   "difficulty_number": 1.9,
+   "meets": [
+    151
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 186,
+  "fields": {
+   "link": "https://open.kattis.com/problems/eta",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.2 Medium",
+   "difficulty_number": 4.2,
+   "meets": [
+    167
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 187,
+  "fields": {
+   "link": "https://open.kattis.com/problems/eulerianpath",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.3 Medium",
+   "difficulty_number": 4.3,
+   "meets": [
+    163
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 188,
+  "fields": {
+   "link": "https://open.kattis.com/problems/exactchange3",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.8 Medium",
+   "difficulty_number": 3.8,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 189,
+  "fields": {
+   "link": "https://open.kattis.com/problems/expectedflightdelay",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.0 Medium",
+   "difficulty_number": 4.0,
+   "meets": [
+    146
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 190,
+  "fields": {
+   "link": "https://open.kattis.com/problems/exponial",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.3 Medium",
+   "difficulty_number": 5.3,
+   "meets": [
+    146
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 191,
+  "fields": {
+   "link": "https://open.kattis.com/problems/eyeofsauron",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.5 Easy",
+   "difficulty_number": 1.5,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 192,
+  "fields": {
+   "link": "https://open.kattis.com/problems/failthemall",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.9 Hard",
+   "difficulty_number": 7.9,
+   "meets": [
+    179
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 193,
+  "fields": {
+   "link": "https://open.kattis.com/problems/fenwick",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.6 Medium",
+   "difficulty_number": 3.6,
+   "meets": [
+    150
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 194,
+  "fields": {
+   "link": "https://open.kattis.com/problems/firefly",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.3 Easy",
+   "difficulty_number": 2.3,
+   "meets": [
+    152,
+    171
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 195,
+  "fields": {
+   "link": "https://open.kattis.com/problems/fizzbuzz",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.3 Easy",
+   "difficulty_number": 1.3,
+   "meets": [
+    157
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 196,
+  "fields": {
+   "link": "https://open.kattis.com/problems/flexible",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.7 Easy",
+   "difficulty_number": 1.7,
+   "meets": [
+    157,
+    164
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 197,
+  "fields": {
+   "link": "https://open.kattis.com/problems/flipfive",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.1 Medium",
+   "difficulty_number": 4.1,
+   "meets": [
+    164
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 198,
+  "fields": {
+   "link": "https://open.kattis.com/problems/forcedchoice",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.4 Easy",
+   "difficulty_number": 1.4,
+   "meets": [
+    148
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 199,
+  "fields": {
+   "link": "https://open.kattis.com/problems/forestforthetrees",
+   "platform": "Kattis",
+   "solution_link": "https://vicnasdev.github.io/PythonSolutions/#view/kattis/Forest%20for%20the%20trees",
+   "difficulty": "4.7 Medium",
+   "difficulty_number": 4.7,
+   "meets": [
+    1
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 200,
+  "fields": {
+   "link": "https://open.kattis.com/problems/freesolo",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.0 Hard",
+   "difficulty_number": 7.0,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 201,
+  "fields": {
+   "link": "https://open.kattis.com/problems/galacticsabotage",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.1 Medium",
+   "difficulty_number": 5.1,
+   "meets": [
+    148
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 202,
+  "fields": {
+   "link": "https://open.kattis.com/problems/gamerank",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.0 Medium",
+   "difficulty_number": 4.0,
+   "meets": [
+    146
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 203,
+  "fields": {
+   "link": "https://open.kattis.com/problems/gcdandlcm",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.1 Medium",
+   "difficulty_number": 4.1,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 204,
+  "fields": {
+   "link": "https://open.kattis.com/problems/gcdpairs",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "8.4 Hard",
+   "difficulty_number": 8.4,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 205,
+  "fields": {
+   "link": "https://open.kattis.com/problems/gcds",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.8 Medium",
+   "difficulty_number": 3.8,
+   "meets": [
+    162
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 206,
+  "fields": {
+   "link": "https://open.kattis.com/problems/gettingthrough",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.9 Hard",
+   "difficulty_number": 5.9,
+   "meets": [
+    1,
+    191
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 207,
+  "fields": {
+   "link": "https://open.kattis.com/problems/goldbach2",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.8 Easy",
+   "difficulty_number": 1.8,
+   "meets": [
+    162
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 208,
+  "fields": {
+   "link": "https://open.kattis.com/problems/golfbot",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.7 Hard",
+   "difficulty_number": 5.7,
+   "meets": [
+    174
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 209,
+  "fields": {
+   "link": "https://open.kattis.com/problems/goodcoalition",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.6 Medium",
+   "difficulty_number": 3.6,
+   "meets": [
+    182,
+    184
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 210,
+  "fields": {
+   "link": "https://open.kattis.com/problems/grass",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.9 Medium",
+   "difficulty_number": 3.9,
+   "meets": [
+    173
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 211,
+  "fields": {
+   "link": "https://open.kattis.com/problems/grasshopper",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.8 Medium",
+   "difficulty_number": 2.8,
+   "meets": [
+    163
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 212,
+  "fields": {
+   "link": "https://open.kattis.com/problems/grid",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.0 Easy",
+   "difficulty_number": 2.0,
+   "meets": [
+    186
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 213,
+  "fields": {
+   "link": "https://open.kattis.com/problems/haypoints",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.0 Easy",
+   "difficulty_number": 2.0,
+   "meets": [
+    149
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 214,
+  "fields": {
+   "link": "https://open.kattis.com/problems/height",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.7 Easy",
+   "difficulty_number": 1.7,
+   "meets": [
+    153
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 215,
+  "fields": {
+   "link": "https://open.kattis.com/problems/heirsdilemma",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.5 Easy",
+   "difficulty_number": 1.5,
+   "meets": [
+    176
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 216,
+  "fields": {
+   "link": "https://open.kattis.com/problems/highqualitytree",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.4 Medium",
+   "difficulty_number": 5.4,
+   "meets": [
+    167
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 217,
+  "fields": {
+   "link": "https://open.kattis.com/problems/homeworkhelp",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.1 Medium",
+   "difficulty_number": 4.1,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 218,
+  "fields": {
+   "link": "https://open.kattis.com/problems/ilovestrings",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.6 Hard",
+   "difficulty_number": 7.6,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 219,
+  "fields": {
+   "link": "https://open.kattis.com/problems/increasingsubsequence",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.8 Medium",
+   "difficulty_number": 2.8,
+   "meets": [
+    160
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 220,
+  "fields": {
+   "link": "https://open.kattis.com/problems/inquiryi",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.4 Easy",
+   "difficulty_number": 2.4,
+   "meets": [
+    154
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 221,
+  "fields": {
+   "link": "https://open.kattis.com/problems/interception",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.7 Hard",
+   "difficulty_number": 7.7,
+   "meets": [
+    146
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 222,
+  "fields": {
+   "link": "https://open.kattis.com/problems/interpreter",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.3 Medium",
+   "difficulty_number": 3.3,
+   "meets": [
+    147
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 223,
+  "fields": {
+   "link": "https://open.kattis.com/problems/islandhopping",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.4 Easy",
+   "difficulty_number": 2.4,
+   "meets": [
+    174
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 224,
+  "fields": {
+   "link": "https://open.kattis.com/problems/joinstrings",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.3 Medium",
+   "difficulty_number": 4.3,
+   "meets": [
+    155
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 225,
+  "fields": {
+   "link": "https://open.kattis.com/problems/justforsidekicks",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.2 Medium",
+   "difficulty_number": 3.2,
+   "meets": [
+    150
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 226,
+  "fields": {
+   "link": "https://open.kattis.com/problems/kitchen",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.7 Medium",
+   "difficulty_number": 3.7,
+   "meets": [
+    176
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 227,
+  "fields": {
+   "link": "https://open.kattis.com/problems/landequality",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.2 Medium",
+   "difficulty_number": 5.2,
+   "meets": [
+    151
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 228,
+  "fields": {
+   "link": "https://open.kattis.com/problems/landlocked",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.0 Medium",
+   "difficulty_number": 5.0,
+   "meets": [
+    161
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 229,
+  "fields": {
+   "link": "https://open.kattis.com/problems/lastguess",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "8.2 Hard",
+   "difficulty_number": 8.2,
+   "meets": [
+    167
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 230,
+  "fields": {
+   "link": "https://open.kattis.com/problems/leprechaunhunt",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.4 Hard",
+   "difficulty_number": 7.4,
+   "meets": [
+    159
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 231,
+  "fields": {
+   "link": "https://open.kattis.com/problems/lineup",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.6 Easy",
+   "difficulty_number": 1.6,
+   "meets": [
+    161
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 232,
+  "fields": {
+   "link": "https://open.kattis.com/problems/locustlocus",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.7 Easy",
+   "difficulty_number": 1.7,
+   "meets": [
+    149
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 233,
+  "fields": {
+   "link": "https://open.kattis.com/problems/longincsubseq",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.5 Medium",
+   "difficulty_number": 3.5,
+   "meets": [
+    160
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 234,
+  "fields": {
+   "link": "https://open.kattis.com/problems/mali",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.0 Medium",
+   "difficulty_number": 5.0,
+   "meets": [
+    153
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 235,
+  "fields": {
+   "link": "https://open.kattis.com/problems/mandelbrot",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.5 Easy",
+   "difficulty_number": 2.5,
+   "meets": [
+    170
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 236,
+  "fields": {
+   "link": "https://open.kattis.com/problems/mazemovement",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.9 Medium",
+   "difficulty_number": 2.9,
+   "meets": [
+    174
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 237,
+  "fields": {
+   "link": "https://open.kattis.com/problems/messages",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.5 Medium",
+   "difficulty_number": 4.5,
+   "meets": [
+    173
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 238,
+  "fields": {
+   "link": "https://open.kattis.com/problems/metaprogramming",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.0 Easy",
+   "difficulty_number": 2.0,
+   "meets": [
+    181
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 239,
+  "fields": {
+   "link": "https://open.kattis.com/problems/minimumscalar",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.6 Easy",
+   "difficulty_number": 1.6,
+   "meets": [
+    173
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 240,
+  "fields": {
+   "link": "https://open.kattis.com/problems/mjehuric",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.6 Easy",
+   "difficulty_number": 1.6,
+   "meets": [
+    153
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 241,
+  "fields": {
+   "link": "https://open.kattis.com/problems/mousepursuit",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.2 Easy",
+   "difficulty_number": 2.2,
+   "meets": [
+    145,
+    148
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 242,
+  "fields": {
+   "link": "https://open.kattis.com/problems/mravi",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.7 Easy",
+   "difficulty_number": 2.7,
+   "meets": [
+    150
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 243,
+  "fields": {
+   "link": "https://open.kattis.com/problems/mrcodeformatgrader",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.0 Easy",
+   "difficulty_number": 2.0,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 244,
+  "fields": {
+   "link": "https://open.kattis.com/problems/mult",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.8 Easy",
+   "difficulty_number": 1.8,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 245,
+  "fields": {
+   "link": "https://open.kattis.com/problems/namegeneration",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.8 Medium",
+   "difficulty_number": 2.8,
+   "meets": [
+    144
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 246,
+  "fields": {
+   "link": "https://open.kattis.com/problems/namegeneration2",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.6 - 6.8 Hard",
+   "difficulty_number": 4.7,
+   "meets": [
+    144
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 247,
+  "fields": {
+   "link": "https://open.kattis.com/problems/narrowartgallery",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.6 Easy",
+   "difficulty_number": 2.6,
+   "meets": [
+    182,
+    184
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 248,
+  "fields": {
+   "link": "https://open.kattis.com/problems/nesteddolls",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "6.0 Hard",
+   "difficulty_number": 6.0,
+   "meets": [
+    160
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 249,
+  "fields": {
+   "link": "https://open.kattis.com/problems/oddgnome",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.6 Easy",
+   "difficulty_number": 1.6,
+   "meets": [
+    156
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 250,
+  "fields": {
+   "link": "https://open.kattis.com/problems/onaveragetheyrepurple",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.8 Medium",
+   "difficulty_number": 3.8,
+   "meets": [
+    159
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 251,
+  "fields": {
+   "link": "https://open.kattis.com/problems/orchard",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.8 Medium",
+   "difficulty_number": 3.8,
+   "meets": [
+    147
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 252,
+  "fields": {
+   "link": "https://open.kattis.com/problems/outofsorts",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.3 Easy",
+   "difficulty_number": 2.3,
+   "meets": [
+    152,
+    171
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 253,
+  "fields": {
+   "link": "https://open.kattis.com/problems/overthehill2",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "6.7 Hard",
+   "difficulty_number": 6.7,
+   "meets": [
+    168
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 254,
+  "fields": {
+   "link": "https://open.kattis.com/problems/pagelayout",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.5 Hard",
+   "difficulty_number": 5.5,
+   "meets": [
+    164
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 255,
+  "fields": {
+   "link": "https://open.kattis.com/problems/pebblesolitaire",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.9 Easy",
+   "difficulty_number": 1.9,
+   "meets": [
+    164,
+    184,
+    186,
+    187,
+    188
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 256,
+  "fields": {
+   "link": "https://open.kattis.com/problems/pebblesolitaire2",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.4 Easy",
+   "difficulty_number": 2.4,
+   "meets": [
+    186,
+    187
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 257,
+  "fields": {
+   "link": "https://open.kattis.com/problems/pebblesolitaire/statistics#toplist_shortest_title",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "",
+   "difficulty_number": null,
+   "meets": [
+    186
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 258,
+  "fields": {
+   "link": "https://open.kattis.com/problems/peggamefortwo",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.3 Medium",
+   "difficulty_number": 3.3,
+   "meets": [
+    148
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 259,
+  "fields": {
+   "link": "https://open.kattis.com/problems/pet",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.3 Easy",
+   "difficulty_number": 1.3,
+   "meets": [
+    147
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 260,
+  "fields": {
+   "link": "https://open.kattis.com/problems/pieceofcake2",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.4 Easy",
+   "difficulty_number": 1.4,
+   "meets": [
+    189
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 261,
+  "fields": {
+   "link": "https://open.kattis.com/problems/pizzaparty",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.9 Hard",
+   "difficulty_number": 5.9,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 262,
+  "fields": {
+   "link": "https://open.kattis.com/problems/playfair",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.7 Easy",
+   "difficulty_number": 2.7,
+   "meets": [
+    148,
+    168
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 263,
+  "fields": {
+   "link": "https://open.kattis.com/problems/pointinpolygon",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.5 Medium",
+   "difficulty_number": 4.5,
+   "meets": [
+    170
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 264,
+  "fields": {
+   "link": "https://open.kattis.com/problems/pokechat",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.5 Easy",
+   "difficulty_number": 1.5,
+   "meets": [
+    148
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 265,
+  "fields": {
+   "link": "https://open.kattis.com/problems/powerstrings",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.3 Medium",
+   "difficulty_number": 5.3,
+   "meets": [
+    148,
+    149,
+    187
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 266,
+  "fields": {
+   "link": "https://open.kattis.com/problems/primaryarithmetic",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.6 Easy",
+   "difficulty_number": 2.6,
+   "meets": [
+    148
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 267,
+  "fields": {
+   "link": "https://open.kattis.com/problems/provincesandgold",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.5 Easy",
+   "difficulty_number": 1.5,
+   "meets": [
+    148
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 268,
+  "fields": {
+   "link": "https://open.kattis.com/problems/radar",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.4 Hard",
+   "difficulty_number": 7.4,
+   "meets": [
+    169
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 269,
+  "fields": {
+   "link": "https://open.kattis.com/problems/radiotransmission",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.2 Medium",
+   "difficulty_number": 4.2,
+   "meets": [
+    169
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 270,
+  "fields": {
+   "link": "https://open.kattis.com/problems/raffle",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.0 Medium",
+   "difficulty_number": 4.0,
+   "meets": [
+    146
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 271,
+  "fields": {
+   "link": "https://open.kattis.com/problems/railroad2",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.5 Easy",
+   "difficulty_number": 1.5,
+   "meets": [
+    186
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 272,
+  "fields": {
+   "link": "https://open.kattis.com/problems/rainbowbowlranges",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "6.5 Hard",
+   "difficulty_number": 6.5,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 273,
+  "fields": {
+   "link": "https://open.kattis.com/problems/reduction",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.0 Medium",
+   "difficulty_number": 5.0,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 274,
+  "fields": {
+   "link": "https://open.kattis.com/problems/remorse",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.4 Easy",
+   "difficulty_number": 2.4,
+   "meets": [
+    169
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 275,
+  "fields": {
+   "link": "https://open.kattis.com/problems/restaurant",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.0 Medium",
+   "difficulty_number": 3.0,
+   "meets": [
+    155,
+    158
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 276,
+  "fields": {
+   "link": "https://open.kattis.com/problems/reverserot",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.6 Easy",
+   "difficulty_number": 1.6,
+   "meets": [
+    168
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 277,
+  "fields": {
+   "link": "https://open.kattis.com/problems/reversiblecyclic",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.2 Medium",
+   "difficulty_number": 3.2,
+   "meets": [
+    148,
+    179
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 278,
+  "fields": {
+   "link": "https://open.kattis.com/problems/rings2",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.7 Medium",
+   "difficulty_number": 3.7,
+   "meets": [
+    149
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 279,
+  "fields": {
+   "link": "https://open.kattis.com/problems/riseandfall",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.5 Medium",
+   "difficulty_number": 4.5,
+   "meets": [
+    179
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 280,
+  "fields": {
+   "link": "https://open.kattis.com/problems/robotprotection",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.4 Easy",
+   "difficulty_number": 2.4,
+   "meets": [
+    170
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 281,
+  "fields": {
+   "link": "https://open.kattis.com/problems/robotsonagrid",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.1 Medium",
+   "difficulty_number": 4.1,
+   "meets": [
+    181
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 282,
+  "fields": {
+   "link": "https://open.kattis.com/problems/roompainting",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.3 Easy",
+   "difficulty_number": 2.3,
+   "meets": [
+    152,
+    171
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 283,
+  "fields": {
+   "link": "https://open.kattis.com/problems/rubiksrevenge",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.9 Hard",
+   "difficulty_number": 5.9,
+   "meets": [
+    176
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 284,
+  "fields": {
+   "link": "https://open.kattis.com/problems/ruffians",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.8 Easy",
+   "difficulty_number": 1.8,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 285,
+  "fields": {
+   "link": "https://open.kattis.com/problems/secretmessage",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.6 Easy",
+   "difficulty_number": 1.6,
+   "meets": [
+    157
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 286,
+  "fields": {
+   "link": "https://open.kattis.com/problems/secretsanta",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.2 Medium",
+   "difficulty_number": 3.2,
+   "meets": [
+    148
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 287,
+  "fields": {
+   "link": "https://open.kattis.com/problems/segmentintersection",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.5 Hard",
+   "difficulty_number": 5.5,
+   "meets": [
+    189
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 288,
+  "fields": {
+   "link": "https://open.kattis.com/problems/settlers2",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.2 Medium",
+   "difficulty_number": 4.2,
+   "meets": [
+    157,
+    159
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 289,
+  "fields": {
+   "link": "https://open.kattis.com/problems/shortestpath3",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.5 Easy",
+   "difficulty_number": 2.5,
+   "meets": [
+    174
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 290,
+  "fields": {
+   "link": "https://open.kattis.com/problems/sleepingonthetrain",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.0 Medium",
+   "difficulty_number": 5.0,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 291,
+  "fields": {
+   "link": "https://open.kattis.com/problems/slikar",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.9 Medium",
+   "difficulty_number": 2.9,
+   "meets": [
+    148
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 292,
+  "fields": {
+   "link": "https://open.kattis.com/problems/snim",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.0 Easy",
+   "difficulty_number": 2.0,
+   "meets": [
+    159
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 293,
+  "fields": {
+   "link": "https://open.kattis.com/problems/snowfall",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.6 Easy",
+   "difficulty_number": 1.6,
+   "meets": [
+    148
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 294,
+  "fields": {
+   "link": "https://open.kattis.com/problems/solitaire",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.0 Medium",
+   "difficulty_number": 3.0,
+   "meets": [
+    186,
+    187
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 295,
+  "fields": {
+   "link": "https://open.kattis.com/problems/sound",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.4 Medium",
+   "difficulty_number": 3.4,
+   "meets": [
+    154
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 296,
+  "fields": {
+   "link": "https://open.kattis.com/problems/speeding",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.5 Easy",
+   "difficulty_number": 1.5,
+   "meets": [
+    148
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 297,
+  "fields": {
+   "link": "https://open.kattis.com/problems/squaredeal",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.9 Medium",
+   "difficulty_number": 2.9,
+   "meets": [
+    181
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 298,
+  "fields": {
+   "link": "https://open.kattis.com/problems/stackingup",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.8 Medium",
+   "difficulty_number": 4.8,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 299,
+  "fields": {
+   "link": "https://open.kattis.com/problems/stampcombinations",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.5 Hard",
+   "difficulty_number": 5.5,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 300,
+  "fields": {
+   "link": "https://open.kattis.com/problems/stockbroker",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.1 Medium",
+   "difficulty_number": 3.1,
+   "meets": [
+    146
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 301,
+  "fields": {
+   "link": "https://open.kattis.com/problems/stockprices",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.7 Easy",
+   "difficulty_number": 1.7,
+   "meets": [
+    158
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 302,
+  "fields": {
+   "link": "https://open.kattis.com/problems/stopcounting",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.2 Medium",
+   "difficulty_number": 5.2,
+   "meets": [
+    162
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 303,
+  "fields": {
+   "link": "https://open.kattis.com/problems/stopwatch",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.4 Easy",
+   "difficulty_number": 1.4,
+   "meets": [
+    162
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 304,
+  "fields": {
+   "link": "https://open.kattis.com/problems/stringfactoring",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.5 Medium",
+   "difficulty_number": 4.5,
+   "meets": [
+    186,
+    187,
+    188
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 305,
+  "fields": {
+   "link": "https://open.kattis.com/problems/stringgame",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.7 Hard",
+   "difficulty_number": 5.7,
+   "meets": [
+    161
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 306,
+  "fields": {
+   "link": "https://open.kattis.com/problems/subprime",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.5 Medium",
+   "difficulty_number": 3.5,
+   "meets": [
+    151
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 307,
+  "fields": {
+   "link": "https://open.kattis.com/problems/subseqhard",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.0 Medium",
+   "difficulty_number": 3.0,
+   "meets": [
+    154
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 308,
+  "fields": {
+   "link": "https://open.kattis.com/problems/supercomputer",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.4 Easy",
+   "difficulty_number": 2.4,
+   "meets": [
+    150
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 309,
+  "fields": {
+   "link": "https://open.kattis.com/problems/swordcounting",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.9 Hard",
+   "difficulty_number": 7.9,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 310,
+  "fields": {
+   "link": "https://open.kattis.com/problems/synchronizinglists",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.6 Easy",
+   "difficulty_number": 1.6,
+   "meets": [
+    152
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 311,
+  "fields": {
+   "link": "https://open.kattis.com/problems/takingoutthetrash",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.0 Medium",
+   "difficulty_number": 3.0,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 312,
+  "fields": {
+   "link": "https://open.kattis.com/problems/teque",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.8 Easy",
+   "difficulty_number": 2.8,
+   "meets": [
+    156
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 313,
+  "fields": {
+   "link": "https://open.kattis.com/problems/ternarianweights",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.1 Medium",
+   "difficulty_number": 3.1,
+   "meets": [
+    146
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 314,
+  "fields": {
+   "link": "https://open.kattis.com/problems/tetration",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.7 Easy",
+   "difficulty_number": 1.7,
+   "meets": [
+    178
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 315,
+  "fields": {
+   "link": "https://open.kattis.com/problems/tetrisgeneration",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.9 Hard",
+   "difficulty_number": 5.9,
+   "meets": [
+    179
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 316,
+  "fields": {
+   "link": "https://open.kattis.com/problems/tgif",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.9 Medium",
+   "difficulty_number": 2.9,
+   "meets": [
+    161
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 317,
+  "fields": {
+   "link": "https://open.kattis.com/problems/threepowers",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.3 Easy",
+   "difficulty_number": 2.3,
+   "meets": [
+    178
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 318,
+  "fields": {
+   "link": "https://open.kattis.com/problems/throwns",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.0 Easy",
+   "difficulty_number": 2.0,
+   "meets": [
+    155,
+    158
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 319,
+  "fields": {
+   "link": "https://open.kattis.com/problems/tictacstate",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.3 Easy",
+   "difficulty_number": 2.3,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 320,
+  "fields": {
+   "link": "https://open.kattis.com/problems/tictactoecounting",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.6 Medium",
+   "difficulty_number": 3.6,
+   "meets": [
+    179
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 321,
+  "fields": {
+   "link": "https://open.kattis.com/problems/tower",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.1 Hard",
+   "difficulty_number": 7.1,
+   "meets": [
+    146
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 322,
+  "fields": {
+   "link": "https://open.kattis.com/problems/traininground3",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.5 Medium",
+   "difficulty_number": 4.5,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 323,
+  "fields": {
+   "link": "https://open.kattis.com/problems/trainsorting",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.5 Medium",
+   "difficulty_number": 4.5,
+   "meets": [
+    160,
+    161
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 324,
+  "fields": {
+   "link": "https://open.kattis.com/problems/triangleornaments",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.5 Easy",
+   "difficulty_number": 2.5,
+   "meets": [
+    189
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 325,
+  "fields": {
+   "link": "https://open.kattis.com/problems/tritiling",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.5 Easy",
+   "difficulty_number": 2.5,
+   "meets": [
+    182,
+    184
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 326,
+  "fields": {
+   "link": "https://open.kattis.com/problems/ultimatebinarywatch",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.0 Easy",
+   "difficulty_number": 2.0,
+   "meets": [
+    151
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 327,
+  "fields": {
+   "link": "https://open.kattis.com/problems/vennintervals",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "8.9 Hard",
+   "difficulty_number": 8.9,
+   "meets": [
+    143
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 328,
+  "fields": {
+   "link": "https://open.kattis.com/problems/virus",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.6 Medium",
+   "difficulty_number": 3.6,
+   "meets": [
+    173
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 329,
+  "fields": {
+   "link": "https://open.kattis.com/problems/warringscoring",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.8 Medium",
+   "difficulty_number": 2.8,
+   "meets": [
+    147
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 330,
+  "fields": {
+   "link": "https://open.kattis.com/problems/wheresmyinternet",
+   "platform": "Kattis",
+   "solution_link": "https://vicnasdev.github.io/PythonSolutions/#view/kattis/Where%20is%20my%20internet",
+   "difficulty": "2.2 Easy",
+   "difficulty_number": 2.2,
+   "meets": [
+    1
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 331,
+  "fields": {
+   "link": "https://open.kattis.com/problems/wordgame2",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.5 Hard",
+   "difficulty_number": 5.5,
+   "meets": [
+    145
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 332,
+  "fields": {
+   "link": "https://open.kattis.com/problems/xormax",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "6.3 Hard",
+   "difficulty_number": 6.3,
+   "meets": [
+    178
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 333,
+  "fields": {
+   "link": "https://open.kattis.com/problems/twostones",
+   "platform": "Kattis",
+   "solution_link": "https://vicnasdev.github.io/PythonSolutions/#view/kattis/Two%20Stones",
+   "difficulty": "1.1 Easy",
+   "difficulty_number": 1.1,
+   "meets": [
+    190
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 334,
+  "fields": {
+   "link": "https://open.kattis.com/problems/tictactoe2",
+   "platform": "Kattis",
+   "solution_link": "https://vicnasdev.github.io/PythonSolutions/#view/kattis/TicTacToe2",
+   "difficulty": "4.0 Medium",
+   "difficulty_number": 4.0,
+   "meets": [
+    190
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 335,
+  "fields": {
+   "link": "https://leetcode.com/problems/count-commas-in-range",
+   "platform": "Leetcode",
+   "solution_link": "",
+   "difficulty": "Easy",
+   "difficulty_number": null,
+   "meets": [
+    193
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 336,
+  "fields": {
+   "link": "https://leetcode.com/problems/count-submatrices-with-top-left-element-and-sum-less-than-k",
+   "platform": "Leetcode",
+   "solution_link": "",
+   "difficulty": "Medium",
+   "difficulty_number": null,
+   "meets": [
+    193
+   ],
+   "categories": [
+    85
+   ]
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 337,
+  "fields": {
+   "link": "https://open.kattis.com/problems/subaruba",
+   "platform": "Kattis",
+   "solution_link": "https://vicnasdev.github.io/PythonSolutions/#view/kattis/Subaruba",
+   "difficulty": "1.9 - 3.8 Medium",
+   "difficulty_number": 2.8499999999999996,
+   "meets": [
+    194
+   ],
+   "categories": [
+    94
+   ]
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 338,
+  "fields": {
+   "link": "https://open.kattis.com/problems/sokkursokkurskorskor",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.3 - 4.8 Medium",
+   "difficulty_number": 3.55,
+   "meets": [
+    195
+   ],
+   "categories": [
+    85
+   ]
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 339,
+  "fields": {
+   "link": "https://open.kattis.com/problems/aquarium",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.7 Hard",
+   "difficulty_number": 7.7,
+   "meets": [
+    200,
+    201
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 340,
+  "fields": {
+   "link": "https://open.kattis.com/problems/bidirectionalcode",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "6.0 Hard",
+   "difficulty_number": 6.0,
+   "meets": [
+    200,
+    201
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 341,
+  "fields": {
+   "link": "https://open.kattis.com/problems/corruptjudge",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.4 Medium",
+   "difficulty_number": 4.4,
+   "meets": [
+    200,
+    201
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 342,
+  "fields": {
+   "link": "https://open.kattis.com/problems/elevatorpitch",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.8 Medium",
+   "difficulty_number": 3.8,
+   "meets": [
+    200,
+    201
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 343,
+  "fields": {
+   "link": "https://open.kattis.com/problems/familyfares",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.5 Hard",
+   "difficulty_number": 5.5,
+   "meets": [
+    200,
+    201
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 344,
+  "fields": {
+   "link": "https://open.kattis.com/problems/generators",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.4 Medium",
+   "difficulty_number": 5.4,
+   "meets": [
+    200,
+    201
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 345,
+  "fields": {
+   "link": "https://open.kattis.com/problems/haughtycuisine",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.6 Easy",
+   "difficulty_number": 1.6,
+   "meets": [
+    200,
+    201
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 346,
+  "fields": {
+   "link": "https://open.kattis.com/problems/incompletesort",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.5 Medium",
+   "difficulty_number": 4.5,
+   "meets": [
+    200,
+    201
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 347,
+  "fields": {
+   "link": "https://open.kattis.com/problems/jigsaw",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.6 Medium",
+   "difficulty_number": 3.6,
+   "meets": [
+    200,
+    201
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 348,
+  "fields": {
+   "link": "https://open.kattis.com/problems/kleptocrat",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.9 Medium",
+   "difficulty_number": 3.9,
+   "meets": [
+    200,
+    201
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 349,
+  "fields": {
+   "link": "https://open.kattis.com/problems/asynchronousupdate",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.8 Easy",
+   "difficulty_number": 1.8,
+   "meets": [
+    199
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 350,
+  "fields": {
+   "link": "https://open.kattis.com/problems/baristaschedule",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.7 Easy",
+   "difficulty_number": 1.7,
+   "meets": [
+    199
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 351,
+  "fields": {
+   "link": "https://open.kattis.com/problems/bettingsim",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.8 Easy",
+   "difficulty_number": 1.8,
+   "meets": [
+    199
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 352,
+  "fields": {
+   "link": "https://open.kattis.com/problems/fibonacho",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "1.2 Easy",
+   "difficulty_number": 1.2,
+   "meets": [
+    199
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 353,
+  "fields": {
+   "link": "https://open.kattis.com/problems/gameshowguessing",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "6.8 Hard",
+   "difficulty_number": 6.8,
+   "meets": [
+    199
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 354,
+  "fields": {
+   "link": "https://open.kattis.com/problems/icpcteams",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.5 Medium",
+   "difficulty_number": 3.5,
+   "meets": [
+    199
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 355,
+  "fields": {
+   "link": "https://open.kattis.com/problems/trainwait",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.2 Medium",
+   "difficulty_number": 5.2,
+   "meets": [
+    199
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 356,
+  "fields": {
+   "link": "https://open.kattis.com/problems/permutastic",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.2 Medium",
+   "difficulty_number": 3.2,
+   "meets": [
+    199
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 357,
+  "fields": {
+   "link": "https://open.kattis.com/problems/rotatepuzzle",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.4 Easy",
+   "difficulty_number": 2.4,
+   "meets": [
+    199
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 358,
+  "fields": {
+   "link": "https://open.kattis.com/problems/rotationcollation",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.8 Hard",
+   "difficulty_number": 7.8,
+   "meets": [
+    199
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 359,
+  "fields": {
+   "link": "https://open.kattis.com/problems/textbookdisplay",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.4 Hard",
+   "difficulty_number": 7.4,
+   "meets": [
+    199
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 360,
+  "fields": {
+   "link": "https://open.kattis.com/problems/vacuumaround",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "7.7 Hard",
+   "difficulty_number": 7.7,
+   "meets": [
+    199
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 361,
+  "fields": {
+   "link": "https://open.kattis.com/problems/xorsharing",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "3.8 Medium",
+   "difficulty_number": 3.8,
+   "meets": [
+    199
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 362,
+  "fields": {
+   "link": "https://open.kattis.com/problems/facultydividingpowers",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.3 Medium",
+   "difficulty_number": 4.3,
+   "meets": [
+    196,
+    198
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 363,
+  "fields": {
+   "link": "https://open.kattis.com/problems/geneticfraud",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "6.2 Hard",
+   "difficulty_number": 6.2,
+   "meets": [
+    196,
+    198
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 364,
+  "fields": {
+   "link": "https://open.kattis.com/problems/indianajones",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.3 Medium",
+   "difficulty_number": 4.3,
+   "meets": [
+    196,
+    198
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 365,
+  "fields": {
+   "link": "https://open.kattis.com/problems/magicstar",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.8 Hard",
+   "difficulty_number": 5.8,
+   "meets": [
+    196,
+    198
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 366,
+  "fields": {
+   "link": "https://open.kattis.com/problems/magicalcrafting",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.6 Hard",
+   "difficulty_number": 5.6,
+   "meets": [
+    196,
+    198
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 367,
+  "fields": {
+   "link": "https://open.kattis.com/problems/brothersdiary",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "2.8 Medium",
+   "difficulty_number": 2.8,
+   "meets": [
+    196,
+    198
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 368,
+  "fields": {
+   "link": "https://open.kattis.com/problems/securityzone",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "6.1 Hard",
+   "difficulty_number": 6.1,
+   "meets": [
+    196,
+    198
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 369,
+  "fields": {
+   "link": "https://open.kattis.com/problems/sightseeing2",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.0 Medium",
+   "difficulty_number": 5.0,
+   "meets": [
+    196,
+    198
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 370,
+  "fields": {
+   "link": "https://open.kattis.com/problems/suitingweavers",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "5.6 Hard",
+   "difficulty_number": 5.6,
+   "meets": [
+    196,
+    198
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "board.problem",
+  "pk": 371,
+  "fields": {
+   "link": "https://open.kattis.com/problems/timetolive",
+   "platform": "Kattis",
+   "solution_link": "",
+   "difficulty": "4.5 Medium",
+   "difficulty_number": 4.5,
+   "meets": [
+    196,
+    198
+   ],
+   "categories": []
+  }
+ },
+ {
+  "model": "events.event",
+  "pk": 1,
+  "fields": {
+   "title": "ICPC 2025",
+   "slug": "icpc-2025",
+   "start": "2025-11-25",
+   "end": null,
+   "summary": "International Collegiate Programming Contest"
+  }
+ },
+ {
+  "model": "events.event",
+  "pk": 2,
+  "fields": {
+   "title": "Tournoi CALCULUM X AEDIROUM",
+   "slug": "domjudge1",
+   "start": "2026-02-11",
+   "end": null,
+   "summary": "# Compétition de Programmation🏆 \r\nPour la première fois cette année, le Calculum  a hébergé sa propre plateforme et organisé un tournoi de programmation avec des questions composées par des étudiants de **l'Université de Montréal** ! \r\n \r\n## Infos :\r\n- 📆 À 16h30\r\n## Langages autorisés :\r\n```diff\r\n+ Python, C, C++, Java, Haskell et C#\r\n```"
+  }
+ },
+ {
+  "model": "events.media",
+  "pk": 3,
+  "fields": {
+   "event": 1,
+   "file": "calculum/events/2026/01/DSC02183.jpg"
+  }
+ }
+]
