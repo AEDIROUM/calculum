@@ -6,9 +6,10 @@ from unittest.mock import Mock, patch
 
 from django.contrib.auth.models import User
 from django.core.management import CommandError, call_command
-from django.test import TestCase
+from django.test import TestCase, override_settings
 
 from board.models import Meet, Problem, Session
+from board.views import group_into_pages
 from cheatsheet.models import Algorithm, AlgorithmCategory
 from events.models import Event
 
@@ -85,3 +86,38 @@ class ContentExportTests(TestCase):
     def test_empty_database_is_not_exported(self):
         with self.assertRaises(CommandError):
             self.export()
+
+
+# Rendering pages must not depend on collectstatic having run
+@override_settings(STORAGES={
+    'default': {'BACKEND': 'django.core.files.storage.FileSystemStorage'},
+    'staticfiles': {'BACKEND': 'django.contrib.staticfiles.storage.StaticFilesStorage'},
+}, ALLOWED_HOSTS=['testserver'])
+class MeetPaginationTests(TestCase):
+    def pages(self, *problem_counts):
+        meets = [Mock(sorted_problems=range(count)) for count in problem_counts]
+        return [[len(m.sorted_problems) for m in page] for page in group_into_pages(meets)]
+
+    def test_small_meets_share_a_page_and_large_ones_do_not(self):
+        self.assertEqual(self.pages(10, 10, 13, 1, 1), [[10], [10], [13], [1, 1]])
+
+    def test_oversized_meet_gets_its_own_page(self):
+        self.assertEqual(self.pages(2, 40, 2), [[2], [40], [2]])
+
+    def test_view_serves_each_page(self):
+        first = Meet.objects.create(date=date(2026, 10, 9))
+        second = Meet.objects.create(date=date(2026, 10, 2))
+        for meet in (first, second):
+            for number in range(10):
+                Problem.objects.create(
+                    link=f'https://example.com/problems/{meet.pk}-{number}',
+                    platform='Other', difficulty='Easy',
+                ).meets.add(meet)
+        url = f'/meets?session={first.session_id}'
+        self.assertEqual(list(self.client.get(url).context['meets']), [first])
+        self.assertEqual(list(self.client.get(url + '&page=2').context['meets']), [second])
+
+    def test_session_without_meets(self):
+        session = Session.objects.create(season='winter', year=2020, time='18:00')
+        response = self.client.get(f'/meets?session={session.pk}')
+        self.assertContains(response, 'Aucune rencontre')
